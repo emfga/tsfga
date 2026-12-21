@@ -34,7 +34,7 @@
     "@commitlint/types": "21.2.3",
     "@types/bun": "1.4.4",
     "publint": "0.3.25",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "turbo": "2.11.10",
     "typescript": "6.0.3"
   }
