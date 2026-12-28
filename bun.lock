@@ -20,7 +20,7 @@
       "name": "@tsfga/core",
       "version": "0.7.1",
       "dependencies": {
-        "@marcbachmann/cel-js": "8.0.0",
+        "@marcbachmann/cel-js": "8.0.1",
       },
       "devDependencies": {
         "@types/bun": "1.4.4",
@@ -202,7 +202,7 @@
 
     "@loaderkit/resolve": ["@loaderkit/resolve@1.0.6", "", { "dependencies": { "@braidai/lang": "^1.0.0" } }, "sha512-G8FdIoF5CypfwmD9rl8BXod5HDn8JqB0CCNBXDTaRZ+yRYhARrrSToX1zg1zy9jX3zLqigsELwhT4gNtkdQAUg=="],
 
-    "@marcbachmann/cel-js": ["@marcbachmann/cel-js@8.0.0", "", { "bin": { "cel-evaluate": "bin/cel-evaluate.js" } }, "sha512-oaTrAziGr3zDLFiMt/yLU3nZuRMawyWQB5X1a0I7s9eGy3JYzX9l8ZXXHyMd64nzbeVFZTewuUShwsZQdK6UCA=="],
+    "@marcbachmann/cel-js": ["@marcbachmann/cel-js@8.0.1", "", { "bin": { "cel-evaluate": "bin/cel-evaluate.js" } }, "sha512-/NKNKHujT17NfCPTSI1tFhuCnwDoGw9SI0Xo6JkDiin4S3EqRXpMkiO9GyALgo9djPfK4b+kYYCl0H4CaF2mug=="],
 
     "@napi-rs/lzma-linux-x64-gnu": ["@napi-rs/lzma-linux-x64-gnu@1.5.1", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-oTXEIha4SsuXdTA4Iyskj0kpdx2yVXdhd75c2v3xGrHFfVMsbhTPZU/nMPL4sWKo4pBHm3aucLaqGlF696dTyQ=="],
 

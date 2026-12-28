@@ -7,7 +7,7 @@
     "jsr:@std/internal@^1.0.14": "1.0.14",
     "jsr:@std/path@^1.1.6": "1.1.6",
     "jsr:@std/testing@1": "1.0.21",
-    "npm:@marcbachmann/cel-js@8.0.0": "8.0.0",
+    "npm:@marcbachmann/cel-js@8.0.1": "8.0.1",
     "npm:@openfga/sdk@*": "0.9.7",
     "npm:@openfga/syntax-transformer@*": "0.2.2",
     "npm:kysely@*": "0.29.7",
@@ -47,8 +47,8 @@
     }
   },
   "npm": {
-    "@marcbachmann/cel-js@8.0.0": {
-      "integrity": "sha512-oaTrAziGr3zDLFiMt/yLU3nZuRMawyWQB5X1a0I7s9eGy3JYzX9l8ZXXHyMd64nzbeVFZTewuUShwsZQdK6UCA==",
+    "@marcbachmann/cel-js@8.0.1": {
+      "integrity": "sha512-/NKNKHujT17NfCPTSI1tFhuCnwDoGw9SI0Xo6JkDiin4S3EqRXpMkiO9GyALgo9djPfK4b+kYYCl0H4CaF2mug==",
       "bin": true
     },
     "@openfga/sdk@0.9.7": {
@@ -329,7 +329,7 @@
   },
   "workspace": {
     "dependencies": [
-      "npm:@marcbachmann/cel-js@8.0.0",
+      "npm:@marcbachmann/cel-js@8.0.1",
       "npm:@openfga/sdk@*",
       "npm:@openfga/syntax-transformer@*",
       "npm:kysely@*",
